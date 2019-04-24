@@ -1,4 +1,4 @@
-#Welcome to the unmanned-system-coordination-machansim wiki!
+# Welcome to the unmanned-system-coordination-machansim wiki!
 
 # 等待（waiting）
    显然是一种高级行为,而且是一种非常复杂的行为(?)
@@ -17,3 +17,5 @@ while(Step()!=-1)
   //agent也一样，思考并不影响做其它事情，大概... 
 }
 ```
+# 关于agent
+  可以修改一些进程的参数。但怎么优化data.h, 以及如何生成行为并记录？
